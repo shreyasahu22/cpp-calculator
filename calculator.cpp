@@ -3,14 +3,14 @@ using namespace std;
 
 int main()
 {
-    int num1, num2;
+    int x, y;
     int choice;
 
-    cout << "Enter num1: ";
-    cin >> num1;
+    cout << "Enter x: ";
+    cin >> x;
 
-    cout << "Enter num2: ";
-    cin >> num2;
+    cout << "Enter y: ";
+    cin >> y;
 
     cout << "Choose operation:\n";
     cout << "1. Addition\n";
@@ -23,22 +23,22 @@ int main()
     switch(choice)
     {
         case 1:
-            cout << "Result = " << num1 + num2;
+            cout << "Result = " << x + y;
             break;
         case 2:
-            cout << "Result = " << num1 - num2;
+            cout << "Result = " << x - y;
             break;
         case 3:
-            cout << "Result = " << num1 * num2;
+            cout << "Result = " << x * y;
             break;
         case 4:
-            if (num2!=0)
-            cout << "Result = " << num1 / num2;
+            if (y!=0)
+            cout << "Result = " << x / y;
             else "Error: division by zero!";
             break;
         case 5: 
-            if (num2!=0)  
-            cout << "Result = " << num1  % num2; 
+            if (y!=0)  
+            cout << "Result = " << x  % y; 
             else "Error: division by zero!";
             break;
         default:
